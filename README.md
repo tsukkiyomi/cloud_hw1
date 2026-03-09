@@ -6,5 +6,5 @@ Bu program kod içinde belirtilen satır sayısı kadar yıldız kullanarak bir 
 
 ## Run and Build Instructions
 ### Python için:
-Programı çalıştırmak için terminale şu komutu yazın:
+Programı çalıştırmak için terminale şu komutu yazınız:
 `python right_triangle_star.py` ya da `python3 right_triangle_star.py`.
